@@ -84,7 +84,11 @@
   - 動作：ログイン後に質問を送り、Bedrockから回答が返った。
   - 公開範囲：`allowed_emails`に設定した利用者のみログインできる認証付きアプリ。
   - 構成：CloudFront、S3、Cognito、API Gateway、Lambda、Amazon Bedrock、CloudWatch Logs。
-  - 月額試算：未実施。後でproblem.mdの手順に従って確認する。
+ - 月額試算：
+  1日10回、1か月30日利用すると仮定する。
+  1か月の呼び出し回数は300回。
+  Bedrockは1回あたり入力2トークン、出力25トークン、合計27トークンだった。
+  実際の料金は公式単価を使って計算する。CloudFront、Lambda、API Gateway、Cognito、S3、CloudWatch Logsの料金も利用量に応じて確認する。
 - AI ツールを使った箇所と、自分で確かめた範囲：
   AIツールを手順確認とエラーの切り分けに使用した。AWSログイン、Bedrockの応答、terraform plan、terraform apply、公開画面へのログイン、チャット回答、認証なしAPIの401、Lambdaログは自分で確認した。
 - 気づき・疑問：
