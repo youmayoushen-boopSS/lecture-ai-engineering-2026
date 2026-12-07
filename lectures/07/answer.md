@@ -108,6 +108,10 @@
 
 ## 片付け
 
-- 片付けの状況：後で行う（予定の時期：宿題の確認後）
+## 片付け
+
+- 片付けの状況：済
 - `terraform destroy` の最後の行：
+  Destroy complete! Resources: 36 destroyed.
 - state 用のバケットの削除：
+  削除完了
